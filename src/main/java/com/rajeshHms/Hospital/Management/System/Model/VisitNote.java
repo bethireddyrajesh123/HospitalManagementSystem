@@ -2,7 +2,7 @@ package com.rajeshHms.Hospital.Management.System.Model;
 
 import jakarta.persistence.*;
 import lombok.Data;
-import org.springframework.data.annotation.Id;
+
 
 import java.time.LocalDateTime;
 
@@ -12,7 +12,7 @@ import java.time.LocalDateTime;
 public class VisitNote {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private int id;
+    private Long id;
     @ManyToOne(optional = false) @JoinColumn(name="appointment_id")
      private Appointment appointment;
   private LocalDateTime createdAt = LocalDateTime.now();

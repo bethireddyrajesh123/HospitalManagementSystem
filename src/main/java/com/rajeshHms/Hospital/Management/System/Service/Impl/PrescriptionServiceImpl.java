@@ -192,7 +192,7 @@ public class PrescriptionServiceImpl implements PrescriptionService {
                 )).collect(Collectors.toList());
                 return new PrescriptionResponse(
                         p.getId(),
-                        p.getVisitNote() != null ? p.getVisitNote().getId() : null,
+                        Math.toIntExact(p.getVisitNote() != null ? p.getVisitNote().getId() : null),
                         p.getIssuedAt(),
                         p.getInstructions(),
                         itemResponses
@@ -223,7 +223,7 @@ public class PrescriptionServiceImpl implements PrescriptionService {
 
         return new PrescriptionResponse(
                 p.getId(),
-                p.getVisitNote() != null ? p.getVisitNote().getId() : null,
+                Math.toIntExact(p.getVisitNote() != null ? p.getVisitNote().getId() : null),
                 p.getIssuedAt(),
                 p.getInstructions(),
                 items

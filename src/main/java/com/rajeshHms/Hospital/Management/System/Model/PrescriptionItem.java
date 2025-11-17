@@ -2,7 +2,8 @@ package com.rajeshHms.Hospital.Management.System.Model;
 
 import jakarta.persistence.*;
 import lombok.Data;
-import org.springframework.data.annotation.Id;
+import jakarta.persistence.Id;
+
 
 import java.math.BigDecimal;
 
